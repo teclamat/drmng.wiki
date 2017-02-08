@@ -1,6 +1,6 @@
 # About
 
-DotD Raids Manager next gen (DRMng in short) is most advanced helper for Dawn of the Dragons browser game. All with SRejects raid joining script, which gotten improved over time by many contributors. At this point, raids sharing was performed with a help of _pastebins_.
+DotD Raids Manager next gen (DRMng in short) is most advanced helper for Dawn of the Dragons browser game. All started with SRejects raid joining script, which gotten improved over time by many contributors. At this point, raids sharing was performed with a help of _pastebins_.
 
 In the meantime, fork of aforementioned script was created. That fork was called _For The Good Of All_ and it was direct predecessor my first script for DotD game. Initial motivation for creating _Mutik's DotD Script_ was bad performance of JS code within FTGOA due to number of contributors and different coding styles.
 
