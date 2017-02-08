@@ -1,6 +1,6 @@
 Searching is main way of selecting wanted raids for joining. It is located in **Raids** tab, under **Searching & Filtering** section. You can search by:
 * Raid name: Directly start typing part of raid name (or raid boss name from link) without spaces
-* Keyword: Prefix keyword name with k: to suggest engine that you want to use keyword and not raid name
+* Keyword: Prefix keyword name with k: to suggest engine, that you want to use keyword instead of raid name
 * Magic (unimplemented): Prefix raid name with m:
 * Difficulty: Suffix any of the above with diff name.  
 Possible values include :n, :h, :l, :nm, :nnm (n and nm)
