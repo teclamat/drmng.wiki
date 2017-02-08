@@ -2,7 +2,8 @@ Searching is main way of selecting wanted raids for joining. It is located in **
 * Raid name: Directly start typing part of raid name (or raid boss name from link) without spaces
 * Keyword: Prefix keyword name with k: to suggest engine that you want to use keyword and not raid name
 * Magic (unimplemented): Prefix raid name with m:
-* Difficulty: Suffix any of the above with diff name. Possible values include :n, :h, :l, :nm, :nnm (n and nm)
+* Difficulty: Suffix any of the above with diff name.  
+Possible values include :n, :h, :l, :nm, :nnm (n and nm)
 
 ## Exclusions
 To exclude particular raid from search or even whole keyword just prefix chunk with minus sign (-), eg. _-tyr, -k:epic_
