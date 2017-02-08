@@ -15,9 +15,10 @@ You can chain your chunks by separating them with space, colon, "or" word and "|
 
 ## Keywords
 Available keywords include:
-* Race tags, eg. k:human, k:plant, k:elite. Exceptions: nightmare queen - k:nmq, magical creature - k:magical
-* Raid sizes, eg. k:small, k:epic
-* Quest zones, eg. k:z3, k:z4-8
+* **Race tags**, eg. k:human, k:plant, k:elite.  
+_Exceptions: nightmare queen - k:nmq, magical creature - k:magical_
+* **Raid sizes**, eg. k:small, k:epic
+* **Quest zones**, eg. k:z3, k:z4-8
 * Other:
- * k:all - selects all raids - used with :diff to select all raids with particular difficulty
- * k:energy - selects all energy raids
+ * **k:all** - selects all raids - used with :diff to select all raids with particular difficulty
+ * **k:energy** - selects all energy raids
