@@ -1,4 +1,4 @@
-Searching is main way of selecting wanted raids for joining. It is located in **Raids** tab, under **Searching & Filtering** section.
+Searching is main way of selecting wanted raids for joining. It is located in **Raids** tab, under **Searching & Joining** section.
 
 You can search by:
 * Raid name: Directly start typing part of raid name (or raid boss name from link) without spaces
